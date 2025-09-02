@@ -1,3 +1,5 @@
+//chat feature comming soon
+
 // Import WebSocket library
 const WebSocket = require("ws");
 
